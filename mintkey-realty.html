@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https:; media-src 'self' https:; connect-src 'none'; frame-src https://www.google.com; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#E4F2E5">
+<title>Mintkey Realty | Property Dealers in Pune</title>
+<meta name="description" content="Buy, rent and sell flats, shops and plots in Pune. Free site visits, home loan guidance and registration help.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"RealEstateAgent","name":"Mintkey Realty","telephone":"+919000000000","address":{"@type":"PostalAddress","streetAddress":"Shivane","addressLocality":"Pune","postalCode":"411023","addressCountry":"IN"},"areaServed":"Pune"}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#E4F2E5;--soft:#D2E8D5;--card:#F6FBF6;--ink:#0B0F0C;--mut:#4B5D4F;--lime:#B9F46A;--line:#BCD6C0;--r:26px}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;padding-bottom:88px;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.w{max-width:1180px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.04;letter-spacing:-.03em;font-weight:800}
+h1{font-size:clamp(42px,10vw,96px)}h2{font-size:clamp(30px,5.6vw,58px)}h3{font-size:20px;letter-spacing:-.01em}
+.mut{color:var(--mut)}.lead{color:var(--mut);max-width:54ch;margin:12px 0 0;font-size:17px}
+.sec{padding:54px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;cursor:pointer;font:inherit;font-weight:700;padding:14px 26px;border-radius:99px;background:var(--ink);color:#fff;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(11,15,12,.18)}
+.btn.lime{background:var(--lime);color:var(--ink)}.btn.line{background:transparent;color:var(--ink);border:2px solid var(--ink)}.btn.sm{padding:10px 18px;font-size:14px}
+header.top{position:fixed;top:0;left:0;right:0;z-index:30;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 20px;background:rgba(228,242,229,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.logo{font-weight:800;font-size:21px;letter-spacing:-.03em;display:flex;align-items:center;gap:8px}
+.logo i{width:26px;height:26px;border-radius:8px;background:var(--ink);display:grid;place-items:center}
+.logo i::after{content:"";width:10px;height:10px;background:var(--lime);border-radius:50%}
+.pill{display:none}
+@media(min-width:860px){.pill{display:flex;gap:4px;background:var(--ink);padding:6px;border-radius:99px}.pill a{color:#BFD3C3;padding:9px 16px;border-radius:99px;font-size:14px;font-weight:500}.pill a.on{background:var(--lime);color:var(--ink);font-weight:700}}
+main{padding-top:68px}
+.tabs{position:fixed;left:12px;right:12px;bottom:12px;z-index:30;background:var(--ink);border-radius:22px;display:flex;padding:6px;gap:2px;box-shadow:0 12px 30px rgba(11,15,12,.3)}
+.tabs a{flex:1;text-align:center;padding:11px 2px;border-radius:17px;color:#BFD3C3;font-size:12px;font-weight:700}
+.tabs a.on{background:var(--lime);color:var(--ink)}
+@media(min-width:860px){.tabs{display:none}body{padding-bottom:0}}
+.hg{display:grid;gap:30px;padding:24px 0 40px}
+@media(min-width:960px){.hg{grid-template-columns:1.1fr .9fr;align-items:center;padding-top:44px}}
+h1 mark{color:var(--ink);padding:0 .1em;border-radius:.16em;background:linear-gradient(var(--lime),var(--lime)) no-repeat left/0% 100%;animation:sweep 1s .5s forwards}
+@keyframes sweep{to{background-size:100% 100%}}
+.sb{background:#fff;border-radius:26px;padding:14px;display:grid;gap:10px;margin-top:26px;box-shadow:0 18px 40px rgba(11,15,12,.08);max-width:560px}
+.seg{display:flex;background:var(--soft);padding:4px;border-radius:99px;overflow-x:auto;scrollbar-width:none}
+.seg button{border:0;background:transparent;font:inherit;font-weight:700;padding:9px 16px;border-radius:99px;cursor:pointer;white-space:nowrap;color:var(--ink)}
+.seg button.on{background:var(--ink);color:#fff}
+select,input,textarea{width:100%;font:inherit;padding:14px 16px;border-radius:14px;border:2px solid var(--line);background:#fff;color:var(--ink)}
+textarea{min-height:100px}
+label{display:block;font-weight:700;font-size:14px;margin:16px 0 6px}
+input[type=range]{padding:0;border:0;background:transparent;accent-color:var(--ink);height:28px}
+.bento{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.bt{border-radius:var(--r);padding:20px;min-height:140px;display:flex;flex-direction:column;justify-content:space-between;font-weight:500}
+.bt b{font-size:clamp(36px,6vw,56px);letter-spacing:-.04em;line-height:1;font-weight:800}
+.bt em{font-style:normal}
+.k{background:var(--ink);color:#fff}.l{background:var(--lime)}.s{background:var(--soft)}
+.sky{grid-column:span 2;min-height:170px;background:var(--card);border:1px solid var(--line);padding:14px 18px}
+.sky svg{width:100%;height:auto;display:block}
+.sk path{fill:none;stroke:var(--ink);stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;animation:draw 3.2s ease forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.tk{background:var(--ink);color:var(--lime);overflow:hidden;white-space:nowrap;padding:16px 0;font-weight:800;font-size:18px}
+.tk div{display:inline-block;animation:mq 38s linear infinite}
+.tk span{margin-right:40px}.tk span::after{content:"\2022";margin-left:40px}
+@keyframes mq{to{transform:translateX(-50%)}}
+.rows{border-top:2px solid var(--ink);margin-top:28px}
+.row{display:grid;grid-template-columns:44px 1fr 44px;gap:14px;align-items:center;padding:24px 8px;border-bottom:2px solid var(--ink);transition:background .25s,padding .25s,color .25s}
+.row:hover{background:var(--ink);color:#fff;padding-left:20px}
+.row .n{font-weight:800;color:var(--mut)}.row h3{font-size:clamp(22px,4vw,36px)}.row p{color:var(--mut);font-size:15px}
+.row:hover .n,.row:hover p{color:#BFD3C3}
+.row .ar{width:44px;height:44px;border-radius:50%;background:var(--lime);display:grid;place-items:center;font-weight:800;color:var(--ink)}
+.car{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 20px 18px;margin:20px -20px 0;scrollbar-width:none}
+.car .pc{flex:0 0 min(78vw,320px);scroll-snap-align:start}
+.gridp{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));margin-top:10px}
+.gridp.list{grid-template-columns:1fr}
+.gridp.list .pc{display:grid;grid-template-columns:minmax(130px,38%) 1fr}.gridp.list .pv{height:100%;min-height:170px}
+.pc{background:var(--card);border-radius:var(--r);overflow:hidden;border:1px solid var(--line);transition:transform .25s,box-shadow .25s}
+.pc:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(11,15,12,.12)}
+.pv{height:176px;position:relative;background:linear-gradient(135deg,#A9DDB1,#58A86C)}
+.pv.t-rent{background:linear-gradient(135deg,#D6EFA6,#8CC152)}.pv.t-comm{background:linear-gradient(135deg,#1C2B21,#0B0F0C)}.pv.t-plot{background:linear-gradient(135deg,#E2F4B8,#B9F46A)}
+.pv img{width:100%;height:100%;object-fit:cover;display:block}
+.hs{position:absolute;inset:0;margin:auto;width:84px;height:84px;color:rgba(11,15,12,.35)}.t-comm .hs{color:rgba(185,244,106,.55)}
+.tg{position:absolute;left:12px;top:12px;background:var(--ink);color:var(--lime);font-size:12px;font-weight:700;padding:5px 12px;border-radius:99px}
+.hb{position:absolute;right:12px;top:12px;width:40px;height:40px;border-radius:50%;border:0;background:#fff;cursor:pointer;font-size:19px;line-height:1}
+.hb.on{background:var(--lime)}
+.pr{position:absolute;left:12px;bottom:12px;background:var(--lime);color:var(--ink);font-weight:800;padding:6px 14px;border-radius:14px;font-size:18px}
+.t-plot .pr,.t-rent .pr{background:var(--ink);color:var(--lime)}
+.pb{padding:16px 18px 18px;display:grid;gap:5px;align-content:start}
+.pb .btn{margin-top:8px}
+.ctl{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:24px 0 8px}
+.ctl select{width:auto;min-width:160px}
+.chip{border:2px solid var(--ink);background:transparent;border-radius:99px;padding:10px 18px;font:inherit;font-weight:700;cursor:pointer;color:var(--ink)}
+.chip.on{background:var(--lime)}
+.tl{display:grid;gap:14px;margin-top:28px}@media(min-width:820px){.tl{grid-template-columns:repeat(4,1fr)}}
+.st{background:var(--card);border-radius:var(--r);padding:22px;border:1px solid var(--line)}
+.st i{font-style:normal;display:grid;place-items:center;width:44px;height:44px;background:var(--ink);color:var(--lime);border-radius:50%;font-weight:800;margin-bottom:14px}
+.st p{color:var(--mut);font-size:15px;margin-top:6px}
+.qs{background:var(--ink);color:#fff;border-radius:34px;padding:36px 26px 26px;margin-top:26px}
+.q{display:none}.q.on{display:block;animation:fade .7s}
+@keyframes fade{from{opacity:0;transform:translateY(14px)}}
+.q blockquote{font-size:clamp(22px,3.6vw,38px);font-weight:700;letter-spacing:-.02em;line-height:1.22}
+.q cite{display:block;margin-top:18px;color:var(--lime);font-style:normal;font-weight:700}
+.q cite span{display:block;color:#9DB5A2;font-weight:500;font-size:14px}
+.qd{display:flex;gap:8px;margin-top:22px}.qd button{width:30px;height:6px;border:0;border-radius:6px;background:#2C3B30;cursor:pointer;padding:0}.qd button.on{background:var(--lime);width:48px}
+.two{display:grid;gap:30px}@media(min-width:900px){.two{grid-template-columns:.8fr 1.2fr;align-items:start}}
+.fq details{border-bottom:2px solid var(--ink);padding:18px 0}
+.fq summary{list-style:none;cursor:pointer;font-weight:800;font-size:19px;display:flex;justify-content:space-between;gap:12px}
+.fq summary::-webkit-details-marker{display:none}
+.fq summary::after{content:"+";font-size:26px;line-height:1}.fq details[open] summary::after{content:"\2013"}
+.fq p{margin-top:10px;color:var(--mut)}
+.cta{background:var(--lime);border-radius:36px;padding:46px 28px;display:grid;gap:20px;justify-items:start}
+.cta h2{max-width:14ch}
+footer{background:var(--ink);color:#BFD3C3;margin-top:30px;padding:46px 0 26px;overflow:hidden}
+footer .big{font-size:clamp(60px,17vw,210px);font-weight:800;letter-spacing:-.05em;color:#17241B;line-height:.9;margin:26px 0 18px;white-space:nowrap}
+footer .cols{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));font-size:14px}
+footer b{color:#fff;display:block;margin-bottom:4px}footer a{color:var(--lime)}
+footer .cr{margin-top:26px;padding-top:16px;border-top:1px solid #1F2E24;text-align:center;font-size:14px}
+.dh{padding:38px 0 8px}.big{font-size:clamp(80px,18vw,190px);font-weight:800;color:var(--lime);-webkit-text-stroke:2px var(--ink);line-height:.88;letter-spacing:-.05em}
+.dg{display:grid;gap:22px;margin-top:20px}@media(min-width:900px){.dg{grid-template-columns:1.3fr .7fr;align-items:start}}
+.card2{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px}
+.card2+.card2{margin-top:16px}
+ul.tick{list-style:none;padding:0;display:grid;gap:12px;margin-top:14px}
+ul.tick li{padding-left:30px;position:relative}
+ul.tick li::before{content:"";position:absolute;left:0;top:7px;width:16px;height:9px;border-left:3px solid var(--ink);border-bottom:3px solid var(--ink);transform:rotate(-45deg)}
+.side{background:var(--ink);color:#fff;border-radius:var(--r);padding:26px;position:sticky;top:84px}
+.side small{color:#9DB5A2}.side b{display:block;font-size:34px;letter-spacing:-.03em;color:var(--lime);margin:6px 0 16px}
+.emi{display:grid;gap:18px;margin-top:24px}@media(min-width:900px){.emi{grid-template-columns:1fr 1fr}}
+.res{background:var(--ink);color:#fff;border-radius:var(--r);padding:26px;display:grid;gap:14px;justify-items:center;text-align:center}
+.res b{font-size:clamp(34px,7vw,52px);letter-spacing:-.04em;color:var(--lime);line-height:1}
+.dn{width:190px;height:190px}.lg{display:flex;gap:18px;font-size:13px;color:#9DB5A2}.lg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}
+.pbar{height:8px;background:var(--soft);border-radius:8px;overflow:hidden;margin:6px 0 22px}.pbar i{display:block;height:100%;width:33%;background:var(--ink);border-radius:8px;transition:width .4s}
+.opts{display:grid;gap:10px;margin-top:16px}
+.opt{text-align:left;font:inherit;font-weight:700;padding:16px 18px;border-radius:16px;border:2px solid var(--ink);background:transparent;cursor:pointer;color:var(--ink);transition:background .2s}
+.opt:hover{background:var(--lime)}
+dialog{border:0;padding:28px 24px 32px;background:var(--bg);color:var(--ink);border-radius:30px 30px 0 0;width:100%;max-width:520px;margin:auto auto 0;position:fixed;bottom:0}
+@media(min-width:860px){dialog{margin:auto;border-radius:30px}}
+dialog::backdrop{background:rgba(11,15,12,.6);backdrop-filter:blur(4px)}
+.x{position:absolute;right:16px;top:12px;border:0;background:none;font-size:30px;cursor:pointer;color:var(--ink)}
+.wa{position:fixed;right:16px;bottom:96px;z-index:29;width:56px;height:56px;border-radius:50%;background:var(--ink);display:grid;place-items:center;box-shadow:0 8px 22px rgba(0,0,0,.3)}
+@media(min-width:860px){.wa{bottom:20px}}
+.rise{opacity:0;transform:translateY(34px) scale(.98);filter:blur(6px);transition:opacity .8s var(--d,0s),transform .8s var(--d,0s),filter .8s var(--d,0s)}
+.rise.in{opacity:1;transform:none;filter:none}
+img,.pv{-webkit-user-drag:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.sk path{stroke-dashoffset:0}h1 mark{background-size:100% 100%}}
+</style>
+</head>
+<body>
+<noscript><p style="padding:40px;text-align:center">Please turn on JavaScript to view this website. Call +91 90000 00000.</p></noscript>
+<header class="top"><a class="logo" href="#home"><i></i>Mintkey Realty</a><nav class="pill" id="pill"></nav><button class="btn lime sm" id="bk">Book visit</button></header>
+<main id="app"></main>
+<footer><div class="w">
+  <div class="cols">
+    <div><b>Mintkey Realty</b>Property dealers in Pune. Buy, rent, sell, commercial and land.<br>(Demo brand. Replace with real details.)</div>
+    <div><b>Visit us</b>Shivane, Pune 411023<br>Open 7 days, 10 AM to 7 PM</div>
+    <div><b>Contact</b>+91 90000 00000<br>hello@example.com</div>
+    <div><b>Follow us</b><a href="#" target="_blank" rel="noopener">Instagram</a> &middot; <a href="#" target="_blank" rel="noopener">Facebook</a> &middot; <a href="#" target="_blank" rel="noopener">YouTube</a> &middot; <a href="https://wa.me/919000000000" target="_blank" rel="noopener">WhatsApp</a></div>
+  </div>
+  <div class="big" aria-hidden="true">Mintkey</div>
+  <div class="cr">Website designed by <a href="#" target="_blank" rel="noopener"><b style="display:inline;color:var(--lime)">Meridia Digital</b></a></div>
+</div></footer>
+<nav class="tabs" id="tabs"></nav>
+<dialog id="sheet"><button class="x" id="sx" aria-label="Close">&times;</button><div id="sb"></div></dialog>
+<a class="wa" id="wa" href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg width="28" height="28" viewBox="0 0 24 24" fill="#B9F46A"><path d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5z"/><circle cx="8" cy="12" r="1.4" fill="#0B0F0C"/><circle cx="12" cy="12" r="1.4" fill="#0B0F0C"/><circle cx="16" cy="12" r="1.4" fill="#0B0F0C"/></svg></a>
+
+<script>
+// ===== EDIT THESE FOR EACH CLIENT =====
+const BRAND = "Mintkey Realty";
+const PHONE_WA = "919000000000";            // WhatsApp number, country code first, no +
+const MAP_Q = "Shivane, Pune";
+const GOOGLE_REVIEW_URL = "#";               // paste the client's Google review link
+const AREAS = ["Shivane","Warje","Khadakwasla","Uttam Nagar","Kondhwa","Nanded City"];
+// SAMPLE content below. Replace with the client's real listings (add img:"photo.jpg" to show a photo), reviews and terms.
+const SERVICES = {
+  buy:{t:"Buy and sell homes",tag:"1, 2, 3 BHK flats, row houses and bungalows",
+    inc:["Verified listings in Shivane, Warje and nearby","Free site visits that fit your schedule","Honest price guidance, no pressure","Negotiation support for buyers and sellers","Help until the keys are in your hand"],
+    steps:["Tell us your budget and area","Shortlist and site visits","Negotiation and booking","Registration and handover"],price:"Free site visits",note:"Fees only when your deal closes"},
+  rent:{t:"Rentals and leasing",tag:"Family flats, bachelor stays and shops",
+    inc:["Family flats and bachelor accommodation","Shops, offices and special-use spaces","Rent agreement and verification help","Owner and tenant screening","Same-day site visits"],
+    steps:["Share your needs and budget","Same-day site visits","Agreement drafting","Move in"],price:"Free to browse",note:"Fees only after you finalise"},
+  comm:{t:"Commercial and land",tag:"Offices, shops, plots and NA land",
+    inc:["Office spaces and retail shops","Open plots, NA and agricultural land","Title and zoning check guidance","Local rate comparison","Introductions to trusted lawyers and surveyors"],
+    steps:["Define purpose and budget","Shortlist and verify","Negotiate","Close and register"],price:"Free consultation",note:"Fees depend on deal size"},
+  docs:{t:"Paperwork and advice",tag:"Registration, agreements, loans and Vastu",
+    inc:["Property registration assistance","Sale and rent agreement drafting","Home loan guidance with banks","Vastu consultation","Stamp duty and documents checklist"],
+    steps:["Share your documents","We check what’s missing","Agreement and forms ready","Registration day support"],price:"Transparent fees",note:"Quoted upfront before we start"}
+};
+const LISTINGS = [
+  {type:"buy",tag:"For sale",t:"2 BHK Flat",area:"Shivane",price:"₹58 L",spec:"780 sq ft"},
+  {type:"buy",tag:"For sale",t:"3 BHK Row House",area:"Warje",price:"₹1.2 Cr",spec:"1,450 sq ft"},
+  {type:"rent",tag:"For rent",t:"1 BHK Flat",area:"Khadakwasla",price:"₹12,000/mo",spec:"Semi-furnished"},
+  {type:"rent",tag:"For rent",t:"2 BHK Family Flat",area:"Shivane",price:"₹18,000/mo",spec:"Near school"},
+  {type:"comm",tag:"Commercial",t:"Ground-floor Shop",area:"Uttam Nagar",price:"₹30,000/mo",spec:"320 sq ft"},
+  {type:"comm",tag:"Commercial",t:"Office Space",area:"Warje",price:"₹45,000/mo",spec:"900 sq ft"},
+  {type:"plot",tag:"Plot",t:"NA Residential Plot",area:"Khadakwasla",price:"₹32 L",spec:"1,500 sq ft"},
+  {type:"buy",tag:"For sale",t:"Independent Bungalow",area:"Nanded City",price:"₹2.4 Cr",spec:"3,200 sq ft"}
+].map((l,i)=>({...l,id:i}));
+const REVIEWS = [
+  ["Honest advice and no pressure. We found our flat in two weekends.","Amit P.","Bought a 2 BHK, Shivane"],
+  ["Rent agreement and verification done in one day. Very smooth.","Neha K.","Rented a flat, Warje"],
+  ["They explained the loan and registration steps clearly. Zero hassle.","Rahul S.","Home loan and registration"],
+  ["Quick replies and a site visit on Sunday. Highly recommended.","Pooja D.","Shop on rent, Uttam Nagar"]
+];
+const FAQ = [["Is the site visit free?","Yes. Book a visit and we’ll take you to shortlisted properties at no cost."],["Do you help with home loans?","Yes. We guide you through bank options and paperwork. Use the EMI page to plan your budget."],["Can I list my property with you?","Yes. Post your requirement and we’ll list it and find serious buyers or tenants."],["Which areas do you cover?","Shivane, Warje, Khadakwasla, Uttam Nagar, Kondhwa, Nanded City and nearby."]];
+// ======================================
+
+const $ = s => document.querySelector(s);
+const wa = t => "https://wa.me/" + PHONE_WA + "?text=" + encodeURIComponent(t);
+const fmt = n => n>=1e7?"₹"+(n/1e7).toFixed(2)+" Cr":n>=1e5?"₹"+(n/1e5).toFixed(1)+" L":"₹"+Math.round(n).toLocaleString("en-IN");
+const TYPES = [["all","All"],["buy","Buy"],["rent","Rent"],["comm","Commercial"],["plot","Plots"]];
+const NAV = [["home","Home"],["listings","Properties"],["services","Services"],["estimate","EMI"],["reviews","Reviews"],["contact","Contact"]];
+const TABS = [["home","Home"],["listings","Homes"],["services","Services"],["estimate","EMI"],["contact","Contact"]];
+const F = {type:"all",area:"",view:"grid",saved:false};
+const SAVED = new Set();
+const HOUSE = '<svg class="hs" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"><path d="M8 30 32 10l24 20M14 26v28h36V26M26 54V38h12v16"/></svg>';
+const MQ = ["Verified listings","Free site visits","Honest pricing","Registration help","Home loan guidance","Shivane","Warje","Khadakwasla","Uttam Nagar","Kondhwa","Nanded City"];
+
+const lcard = l => `<article class="pc"><div class="pv t-${l.type}">${l.img?`<img src="${l.img}" alt="${l.t}" loading="lazy">`:HOUSE}<span class="tg">${l.tag}</span><button class="hb${SAVED.has(l.id)?" on":""}" data-id="${l.id}" aria-label="Save property">${SAVED.has(l.id)?"&#9829;":"&#9825;"}</button><span class="pr">${l.price}</span></div><div class="pb"><h3>${l.t}</h3><p class="mut">${l.area} &middot; ${l.spec}</p><a class="btn line sm" target="_blank" rel="noopener" href="${wa("Hi, I’m interested in: "+l.t+", "+l.area+" ("+l.price+")")}">Enquire on WhatsApp</a></div></article>`;
+const rows = () => Object.entries(SERVICES).map(([k,s],i)=>`<a class="row" href="#${k}"><span class="n">0${i+1}</span><div><h3>${s.t}</h3><p>${s.tag}</p></div><span class="ar">&rarr;</span></a>`).join("");
+const slider = () => `<div class="qs">${REVIEWS.map((r,i)=>`<div class="q${i?"":" on"}"><blockquote>“${r[0]}”</blockquote><cite>${r[1]}<span>${r[2]}</span></cite></div>`).join("")}<div class="qd">${REVIEWS.map((r,i)=>`<button class="${i?"":"on"}" aria-label="Review ${i+1}"></button>`).join("")}</div></div>`;
+
+const PAGES = {
+  home(){
+    return `<div class="page">
+    <section class="w hg"><div>
+      <h1>Homes that feel like <mark>yours</mark> from day one.</h1>
+      <p class="lead">Buy, rent or sell across west Pune. Verified listings, free site visits and the paperwork handled.</p>
+      <div class="sb"><div class="seg" id="hs">${TYPES.slice(1).map((t,i)=>`<button class="${i?"":"on"}" data-v="${t[0]}">${t[1]}</button>`).join("")}</div>
+        <select id="ha" aria-label="Area"><option value="">Any area in Pune</option>${AREAS.map(a=>`<option>${a}</option>`).join("")}</select>
+        <button class="btn" id="hgo">Search properties</button></div></div>
+      <div class="bento">
+        <div class="bt sky"><svg class="sk" viewBox="0 0 400 120" aria-hidden="true"><circle cx="352" cy="34" r="16" fill="#B9F46A" stroke="none"/><path pathLength="1" d="M0 110H400"/><path pathLength="1" d="M20 110V54H72V110" style="animation-delay:.3s"/><path pathLength="1" d="M84 110V50L118 24 152 50V110M104 110V84h28v26" style="animation-delay:.8s"/><path pathLength="1" d="M168 110V34H226V110M180 50h10M204 50h10M180 70h10M204 70h10M180 90h10M204 90h10" style="animation-delay:1.3s"/><path pathLength="1" d="M242 110V68H290V110M254 82h8M270 82h8" style="animation-delay:1.8s"/><path pathLength="1" d="M308 110V90M308 90a14 14 0 1 1 .1 0" style="animation-delay:2.3s"/></svg></div>
+        <div class="bt k"><span>Google rating</span><b><em data-c="4.9">0</em>&#9733;</b></div>
+        <div class="bt l"><span>Deals closed</span><b><em data-c="800">0</em>+</b></div>
+        <div class="bt s" style="grid-column:span 2"><span>Free site visits, 7 days a week</span><b style="font-size:clamp(26px,4vw,38px)">10 AM to 7 PM</b></div>
+      </div></section>
+    <div class="tk"><div>${MQ.concat(MQ).map(t=>`<span>${t}</span>`).join("")}</div></div>
+    <section class="sec w"><h2>What we do</h2><p class="lead">Tap one to see what’s included, how it works and what it costs.</p><div class="rows">${rows()}</div></section>
+    <section class="sec w" style="padding-top:10px"><h2>Fresh on the market</h2><p class="lead">Swipe to browse. Sample listings for the demo.</p>
+      <div class="car">${LISTINGS.slice(0,6).map(lcard).join("")}</div><a class="btn" href="#listings">See all properties</a></section>
+    <section class="sec w"><h2>Four steps to your keys</h2><div class="tl">${["Tell us what you need|Budget, area and type of property.","See it in person|Free site visits that fit your week.","Agree and book|We help negotiate and finalise.","Registration done|Paperwork and handover, handled."].map((x,i)=>{const [t,d]=x.split("|");return `<div class="st"><i>${i+1}</i><h3>${t}</h3><p>${d}</p></div>`}).join("")}</div></section>
+    <section class="sec w" style="padding-top:10px"><h2>People love working with us</h2>${slider()}</section>
+    <section class="sec w"><div class="two"><div><h2>Good to know</h2><p class="lead">Quick answers before you call.</p></div><div class="fq">${FAQ.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join("")}</div></div></section>
+    <section class="w"><div class="cta"><h2>Let’s find the right place for you.</h2><p>Tell us what you need and we’ll reply within the hour.</p><a class="btn" href="#contact">Post your requirement</a></div></section></div>`;
+  },
+  services(){
+    return `<div class="page"><section class="sec w"><h2>Our services</h2><p class="lead">Everything for buying, renting, selling and the paperwork in between.</p><div class="rows">${rows()}</div></section></div>`;
+  },
+  listings(){
+    return `<div class="page"><section class="sec w"><h2>Properties in Pune</h2><p class="lead">Sample listings for the demo. Filter by type and area, or switch to list view.</p>
+      <div class="ctl"><div class="seg" id="lf">${TYPES.map(t=>`<button class="${t[0]===F.type?"on":""}" data-v="${t[0]}">${t[1]}</button>`).join("")}</div>
+        <select id="la" aria-label="Area"><option value="">All areas</option>${AREAS.map(a=>`<option${a===F.area?" selected":""}>${a}</option>`).join("")}</select>
+        <div class="seg" id="vw"><button data-v="grid" class="${F.view==="grid"?"on":""}">Grid</button><button data-v="list" class="${F.view==="list"?"on":""}">List</button></div>
+        <button class="chip${F.saved?" on":""}" id="sv">Saved (<span id="sc">${SAVED.size}</span>)</button></div>
+      <p class="mut" id="cnt"></p><div class="gridp" id="lg"></div></section></div>`;
+  },
+  estimate(){
+    return `<div class="page"><section class="sec w"><h2>Home loan EMI</h2><p class="lead">Slide to see your monthly EMI. This is an estimate, banks set the final rate.</p>
+      <div class="emi"><div class="card2" id="calc">
+        <label>Property price: <span id="v1"></span></label><input type="range" id="pp" min="1000000" max="30000000" step="500000" value="6000000">
+        <label>Down payment: <span id="v2"></span></label><input type="range" id="dp" min="10" max="50" step="5" value="20">
+        <label>Interest rate: <span id="v3"></span></label><input type="range" id="ir" min="6.5" max="12" step="0.05" value="8.75">
+        <label>Loan period: <span id="v4"></span></label><input type="range" id="ty" min="5" max="30" step="1" value="20"></div>
+      <div class="res"><small style="color:#9DB5A2">Your monthly EMI</small><b id="emi">-</b>
+        <svg class="dn" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="48" fill="none" stroke="#2C3B30" stroke-width="18"/><circle id="arc" cx="60" cy="60" r="48" fill="none" stroke="#B9F46A" stroke-width="18" stroke-dasharray="0 301.6" transform="rotate(-90 60 60)"/></svg>
+        <div class="lg"><span><i style="background:#B9F46A"></i>Loan amount</span><span><i style="background:#2C3B30;border:1px solid #5A6E5E"></i>Interest</span></div>
+        <small id="emd" style="color:#9DB5A2"></small><a class="btn lime" id="send" target="_blank" rel="noopener" href="#">Ask about a home loan</a></div></div></section></div>`;
+  },
+  reviews(){
+    return `<div class="page"><section class="sec w"><h2>4.9 out of 5 on Google</h2><p class="lead">What recent clients say (sample reviews for the demo).</p>${slider()}
+      <div class="dg" style="margin-top:40px"><div><div class="card2"><h3>Share your experience</h3><form id="rf">
+        <label for="rn">Your name</label><input id="rn" required>
+        <label>Rating</label><div class="seg" id="rs" style="display:inline-flex">${[5,4,3,2,1].map((n,i)=>`<button type="button" class="${i?"":"on"}" data-v="${n}">${n} &#9733;</button>`).join("")}</div>
+        <label for="rt">Your review</label><textarea id="rt" required></textarea>
+        <br><br><button class="btn" type="submit">Send review</button>${GOOGLE_REVIEW_URL!=="#"?` <a class="btn line" target="_blank" rel="noopener" href="${GOOGLE_REVIEW_URL}">Review on Google</a>`:""}</form></div></div></div></section></div>`;
+  },
+  contact(){
+    return `<div class="page"><section class="sec w"><h2>Post your requirement</h2><p class="lead">Three quick steps. We’ll reply on WhatsApp within the hour.</p>
+      <div class="dg"><div class="card2"><div class="pbar"><i id="pb"></i></div><div id="stp"></div></div>
+      <div><div class="card2"><h3>Visit or call us</h3><p class="mut" style="margin-top:8px">Shivane, Pune 411023<br>Open 7 days, 10 AM to 7 PM<br>+91 90000 00000<br>hello@example.com</p></div>
+        <iframe title="Map" loading="lazy" style="width:100%;height:240px;border:0;border-radius:26px;margin-top:16px" src="https://www.google.com/maps?q=${encodeURIComponent(MAP_Q)}&output=embed"></iframe></div></div></section></div>`;
+  }
+};
+function detail(k){
+  const s = SERVICES[k], keys = Object.keys(SERVICES), nx = keys[(keys.indexOf(k)+1)%keys.length];
+  return `<div class="page"><section class="sec w" style="padding-top:20px"><a class="mut" href="#services">&larr; All services</a>
+    <div class="dh"><div class="big">0${keys.indexOf(k)+1}</div><h2 style="margin-top:14px">${s.t}</h2><p class="lead">${s.tag}</p></div>
+    <div class="dg"><div><div class="card2"><h3>What’s included</h3><ul class="tick">${s.inc.map(i=>`<li>${i}</li>`).join("")}</ul></div>
+      <div class="card2"><h3>How it works</h3><div class="tl" style="grid-template-columns:1fr;margin-top:16px">${s.steps.map((i,n)=>`<div style="display:flex;gap:14px;align-items:center"><span class="st" style="padding:0;width:38px;height:38px;display:grid;place-items:center;border-radius:50%;background:var(--ink);color:var(--lime);font-weight:800;flex:none">${n+1}</span>${i}</div>`).join("")}</div></div></div>
+      <div class="side"><small>What it costs</small><b>${s.price}</b><p style="color:#BFD3C3;margin-bottom:18px">${s.note}</p>
+        <a class="btn lime" style="width:100%" href="#contact">Post requirement</a><br><br><a class="btn line" style="width:100%;color:#fff;border-color:#fff" target="_blank" rel="noopener" href="${wa("Hi, I want to know more about: "+s.t)}">Ask on WhatsApp</a></div></div>
+    <div style="margin-top:34px"><a class="chip" href="#${nx}">Next: ${SERVICES[nx].t} &rarr;</a></div></section></div>`;
+}
+
+function initEstimate(){
+  const calc = () => {
+    const P=+$("#pp").value,d=+$("#dp").value,r=+$("#ir").value/1200,n=+$("#ty").value*12,L=P*(1-d/100),
+      emi=L*r*Math.pow(1+r,n)/(Math.pow(1+r,n)-1),e="₹"+Math.round(emi).toLocaleString("en-IN");
+    $("#v1").textContent=fmt(P);$("#v2").textContent=d+"% ("+fmt(P*d/100)+")";$("#v3").textContent=(+$("#ir").value).toFixed(2)+"%";$("#v4").textContent=$("#ty").value+" years";
+    $("#emi").textContent=e;$("#emd").textContent="Loan "+fmt(L)+" · total interest "+fmt(emi*n-L);
+    $("#arc").setAttribute("stroke-dasharray",(L/(emi*n)*301.6).toFixed(1)+" 301.6");
+    $("#send").href=wa("Hi, I need home loan guidance. Property "+fmt(P)+", loan "+fmt(L)+", EMI about "+e+" per month.");
+  };
+  $("#calc").addEventListener("input",calc);calc();
+}
+function initContact(){
+  let st=0;const D={},box=$("#stp");
+  const draw=()=>{
+    $("#pb").style.width=((st+1)*33.4)+"%";
+    if(st===0){box.innerHTML=`<h3>What do you need?</h3><div class="opts">${["Buy a property","Rent a property","Sell my property","Give my property on rent","Commercial space or plot"].map(v=>`<button class="opt">${v}</button>`).join("")}</div>`;
+      box.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{D.s=b.textContent;st=1;draw()});}
+    if(st===1){box.innerHTML=`<h3>${D.s}</h3><label for="n">Your name</label><input id="n"><label for="p">Phone number</label><input id="p" type="tel"><label for="b">Budget</label><input id="b" placeholder="e.g. 50 to 70 lakh"><br><br><button class="btn line" id="bk1">Back</button> <button class="btn" id="nx">Next</button>`;
+      $("#bk1").onclick=()=>{st=0;draw()};$("#nx").onclick=()=>{D.n=$("#n").value;D.p=$("#p").value;D.b=$("#b").value;if(!D.n||!D.p){$("#n").focus();return}st=2;draw()};}
+    if(st===2){box.innerHTML=`<h3>Almost done</h3><label for="ar">Preferred area</label><select id="ar"><option value="">Any area</option>${AREAS.map(a=>`<option>${a}</option>`).join("")}</select><label for="d">Site visit date</label><input id="d" type="date"><br><br><button class="btn line" id="bk2">Back</button> <button class="btn" id="go">Send on WhatsApp</button>`;
+      $("#bk2").onclick=()=>{st=1;draw()};
+      $("#go").onclick=()=>window.open(wa(`Hi, I want to post a requirement.\nI want to: ${D.s}\nName: ${D.n}\nPhone: ${D.p}\nBudget: ${D.b||"-"}\nArea: ${$("#ar").value||"Any"}\nVisit date: ${$("#d").value||"-"}`),"_blank");}
+  };
+  draw();
+}
+function initMore(h){
+  if(h==="home"){let t="buy";
+    $("#hs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;$("#hs").querySelectorAll("button").forEach(c=>c.classList.remove("on"));b.classList.add("on");t=b.dataset.v});
+    $("#hgo").onclick=()=>{F.type=t;F.area=$("#ha").value;F.saved=false;location.hash="listings"};}
+  if(h==="listings"){
+    const draw=()=>{const r=LISTINGS.filter(l=>(F.type==="all"||l.type===F.type)&&(!F.area||l.area===F.area)&&(!F.saved||SAVED.has(l.id)));
+      $("#cnt").textContent=r.length+(r.length===1?" property":" properties");
+      $("#lg").className="gridp"+(F.view==="list"?" list":"");
+      $("#lg").innerHTML=r.length?r.map(lcard).join(""):'<p class="lead">Nothing here yet. Try another filter, or post your requirement and we’ll find one for you.</p>'};
+    const seg=(id,fn)=>$(id).addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;$(id).querySelectorAll("button").forEach(c=>c.classList.remove("on"));b.classList.add("on");fn(b.dataset.v);draw()});
+    seg("#lf",v=>F.type=v);seg("#vw",v=>F.view=v);
+    $("#la").onchange=()=>{F.area=$("#la").value;draw()};
+    $("#sv").onclick=e=>{F.saved=!F.saved;e.currentTarget.classList.toggle("on",F.saved);draw()};
+    window.redrawL=draw;draw();}
+  if(h==="reviews"){let rt=5;
+    $("#rs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;$("#rs").querySelectorAll("button").forEach(c=>c.classList.remove("on"));b.classList.add("on");rt=b.dataset.v});
+    $("#rf").addEventListener("submit",e=>{e.preventDefault();window.open(wa(`New review for ${BRAND}\nName: ${$("#rn").value}\nRating: ${rt}/5\n${$("#rt").value}`),"_blank")});}
+  if(h==="estimate") initEstimate();
+  if(h==="contact") initContact();
+}
+let tm;
+function initFx(){
+  clearInterval(tm);
+  const qs=[...document.querySelectorAll(".q")],qd=[...document.querySelectorAll(".qd button")];
+  if(qs.length){let i=0;const go=n=>{i=n;qs.forEach((e,k)=>e.classList.toggle("on",k===n));qd.forEach((e,k)=>e.classList.toggle("on",k===n))};
+    qd.forEach((d,k)=>d.onclick=()=>{go(k);clearInterval(tm)});tm=setInterval(()=>go((i+1)%qs.length),6000);}
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;io.unobserve(e.target);
+    const el=e.target,end=+el.dataset.c,dec=end%1?1:0,t0=performance.now();
+    const f=t=>{const p=Math.min((t-t0)/1600,1);el.textContent=(end*(1-Math.pow(1-p,3))).toFixed(dec);if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)}),{threshold:.6});
+  document.querySelectorAll("[data-c]").forEach(e=>io.observe(e));
+  const rv=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;rv.unobserve(e.target);e.target.classList.add("in");
+    setTimeout(()=>e.target.classList.remove("rise","in"),1300)}),{threshold:.1});
+  document.querySelectorAll("#app h2,#app .lead,#app .row,#app .gridp .pc,#app .st,#app .bt,#app .fq details,#app .cta,#app .qs,#app .side,#app .card2,#app .res").forEach((e,i)=>{
+    e.style.setProperty("--d",(i%4)*.08+"s");e.classList.add("rise");rv.observe(e)});
+}
+function openSheet(){
+  let k="";const d=$("#sheet"),b=$("#sb");
+  const s1=()=>{b.innerHTML=`<h3>What are you looking for?</h3><div class="opts">${["Buy a home","Rent a home","Commercial space","Plot or land","Sell my property"].map(v=>`<button class="opt">${v}</button>`).join("")}</div>`;
+    b.querySelectorAll(".opt").forEach(c=>c.onclick=()=>{k=c.textContent;s2()})};
+  const s2=()=>{b.innerHTML=`<h3>${k}</h3><label for="qn">Your name</label><input id="qn"><label for="qp">Phone</label><input id="qp" type="tel"><label for="qt">Preferred visit date</label><input id="qt" type="date"><br><br><button class="btn" id="qg">Book my site visit</button>`;
+    $("#qg").onclick=()=>{window.open(wa(`Hi, I want to book a site visit.\nLooking for: ${k}\nName: ${$("#qn").value||"-"}\nPhone: ${$("#qp").value||"-"}\nDate: ${$("#qt").value||"-"}`),"_blank");d.close()}};
+  s1();d.showModal();
+}
+function render(){
+  const h = location.hash.slice(1) || "home";
+  const key = SERVICES[h] ? "services" : (PAGES[h] ? h : "home");
+  $("#app").innerHTML = SERVICES[h] ? detail(h) : PAGES[key]();
+  $("#pill").innerHTML = NAV.map(([k,l])=>`<a href="#${k}" class="${k===key?"on":""}">${l}</a>`).join("");
+  $("#tabs").innerHTML = TABS.map(([k,l])=>`<a href="#${k}" class="${k===key?"on":""}">${l}</a>`).join("");
+  $("#wa").href = wa("Hi "+BRAND+", I’m looking for a property.");
+  initMore(key);
+  initFx();
+  window.scrollTo(0,0);
+}
+Object.freeze(SERVICES);Object.freeze(REVIEWS);Object.freeze(LISTINGS);
+$("#bk").onclick=openSheet;$("#sx").onclick=()=>$("#sheet").close();
+$("#sheet").addEventListener("click",e=>{if(e.target===$("#sheet"))$("#sheet").close()});
+document.addEventListener("click",e=>{
+  const b=e.target.closest(".hb");if(!b)return;
+  const id=+b.dataset.id;SAVED.has(id)?SAVED.delete(id):SAVED.add(id);
+  b.classList.toggle("on",SAVED.has(id));b.innerHTML=SAVED.has(id)?"&#9829;":"&#9825;";
+  const sc=$("#sc");if(sc)sc.textContent=SAVED.size;
+  if(F.saved&&window.redrawL)window.redrawL();
+});
+// light deterrents only: stops casual image saving. Cannot truly hide front-end code.
+document.addEventListener("contextmenu",e=>{if(e.target.closest("img,.pv"))e.preventDefault()});
+document.addEventListener("dragstart",e=>{if(e.target.tagName==="IMG")e.preventDefault()});
+const safe=()=>{try{render()}catch(e){$("#app").innerHTML='<div class="w" style="padding:60px 20px"><h2>Something went wrong</h2><p class="lead">Please refresh, or call us on +91 90000 00000.</p></div>'}};
+addEventListener("hashchange",safe);
+safe();
+</script>
+</body>
+</html>
